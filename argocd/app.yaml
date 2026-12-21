@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<your-username>/gitops-lab.git
+    repoURL: https://github.com/kobeydon/gitops-lab.git
     targetRevision: HEAD
     path: manifests
   destination:
