@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx:1.27
+          image: ghcr.io/kobeydon/gitops-lab-web:b051a70
           ports:
             - containerPort: 80
