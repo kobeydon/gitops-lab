@@ -16,6 +16,6 @@ spec:
         - name: ghcr-pull
       containers:
         - name: nginx
-          image: ghcr.io/kobeydon/gitops-lab-web:98bf3d7
+          image: ghcr.io/kobeydon/gitops-lab-web:7a78f6a
           ports:
             - containerPort: 80
