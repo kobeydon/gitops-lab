@@ -1,6 +1,9 @@
 # Lab Notes
 
-A step-by-step record of how I built this GitOps lab, so it can be reproduced. Problems I ran into and how I solved them are in [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
+A step-by-step record of how this GitOps lab was built, so it can be reproduced.
+
+Actual and created issues to simulate troubleshooting is recorded in
+[TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
 Replace `<github-username>` with your own GitHub username wherever it appears.
 
