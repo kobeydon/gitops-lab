@@ -17,5 +17,5 @@ spec:
           image: ghcr.io/kobeydon/gitops-lab-web:98bf3d7
           ports:
             - containerPort: 80
-          imagePullSecrets:
-            - name: ghcr-pull
+          # imagePullSecrets:
+          #   - name: ghcr-pull
